@@ -1,4 +1,4 @@
-(Incomplete. More coming soon.)
+## (Incomplete. More coming soon.)
 
 ###1. Create a javascript-backed Azure Mobile App Service (formerly Azure Mobile Service)
 
@@ -22,3 +22,4 @@ When you created the mobile service, it created a database for you. Browse to th
 
 [[images/XamarinCRMv2CustomerDataService_OpenDB.png]]
 
+###6. (Incomplete. More coming soon.)
