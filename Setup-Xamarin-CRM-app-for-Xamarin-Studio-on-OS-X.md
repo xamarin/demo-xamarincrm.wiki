@@ -27,7 +27,6 @@ Follow this [guide](http://developer.xamarin.com/guides/android/getting_started/
 
 ### 5. Project Setup
 
-##Restore NuGet packages
 Restore NuGet packages for the project
 
 [[images/XamStudio_RestorePackages.png|width=400px]]
@@ -39,10 +38,38 @@ If maps do not show up on the Android version of the app, make sure you have fol
 If the maps still do not render, you may need to generate your own API key for Google Maps API v2. Instructions on how to do this are located here:
 
 http://developer.xamarin.com/guides/android/platform_features/maps_and_location/maps/obtaining_a_google_maps_api_key/
-### 7. Debugging
+### 7. Debugging of iOS
 
-####iOS
-[[images/XamStudio_Debug_ConfigSelection.png|width=400px]]
+######Choose the Debug configuration:
 
-####Android
-[[images/XamStudio_Debug_DeviceSelection.png|width=400px]]
+[[images/XamStudio_Debug_ConfigSelection.png|width=350px]]
+
+######Set the iOS project to be the Startup Project:
+
+[[images/XamStudio_Debug_SetStartupiOS.png|width=400px]]
+
+######Depending on whether you're debugging on the iOS simulator or a connected iOS device, make a selection:
+
+[[images/XamStudio_Debug_DeviceSelection.png|width=350px]]
+
+######Start debugging by hitting the Play button:
+
+[[images/XamStudio_Debug_iOS.png|width=500px]]
+
+### 8. Debugging for Android
+
+######Choose the Debug configuration:
+
+[[images/XamStudio_Debug_ConfigSelection.png|width=350px]]
+
+######Set the Android project to be the Startup Project:
+
+[[images/XamStudio_Debug_SetStartupAndroid.png|width=400px]]
+
+######Depending on whether you're debugging on the Xamarin Android Player or a connected device, make a selection:
+
+[[images/XamStudio_Debug_DeviceSelection.png|width=350px]]
+
+######Start debugging by hitting the Play button:
+
+[[images/XamStudio_Debug_Android.png|width=500px]]
