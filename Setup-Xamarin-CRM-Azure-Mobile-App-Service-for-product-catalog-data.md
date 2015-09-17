@@ -6,9 +6,12 @@ This task is beyond the scope of this instruction document. You may find more in
 http://azure.microsoft.com/en-us/updates/general-availability-mobile-services-net-backend/
 
 The basic overview is:
-1. You'll be creating a service instance via Azure's web portal.
-2. You will then connect to your Azure account from Visual Studio, and select the Azure Mobile App Service that you just created via the web interface.
-3. You then publish the Azure Mobile App Service to your selected Azure service instance via Visual Studio.
+
+1. Create a .NET-backed service instance via Azure's web portal.
+2. Connect to your Azure account from Visual Studio, and select the Azure Mobile App Service that you just created via the web interface.
+3. Publish the Azure Mobile App Service to your selected Azure service instance via Visual Studio.
+
+Find more information in Microsoft's documentation about Azure Mobile App Services.
 
 ###2. Publish the service
 
