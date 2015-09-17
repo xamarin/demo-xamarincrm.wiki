@@ -38,7 +38,7 @@ If maps do not show up on the Android version of the app, make sure you have fol
 If the maps still do not render, you may need to generate your own API key for Google Maps API v2. Instructions on how to do this are located here:
 
 http://developer.xamarin.com/guides/android/platform_features/maps_and_location/maps/obtaining_a_google_maps_api_key/
-### 7. Debugging of iOS
+### 7. Debugging for iOS
 
 ######Choose the Debug configuration:
 
