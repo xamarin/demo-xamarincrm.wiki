@@ -50,7 +50,7 @@ http://developer.xamarin.com/guides/android/platform_features/maps_and_location/
 
 ######Depending on whether you're debugging on the iOS simulator or a connected iOS device, make a selection:
 
-[[images/XamStudio_Debug_DeviceSelection.png|width=350px]]
+[[images/XamStudio_Debug_DeviceSelectioniOS.png|width=350px]]
 
 ######Start debugging by hitting the Play button:
 
@@ -68,7 +68,7 @@ http://developer.xamarin.com/guides/android/platform_features/maps_and_location/
 
 ######Depending on whether you're debugging on the Xamarin Android Player or a connected device, make a selection:
 
-[[images/XamStudio_Debug_DeviceSelection.png|width=350px]]
+[[images/XamStudio_Debug_DeviceSelectionAndroid.png|width=350px]]
 
 ######Start debugging by hitting the Play button:
 
